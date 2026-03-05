@@ -11,7 +11,7 @@ Provides a generic `FeatureCollection` schema for map layers with flexible featu
 
 | Property | Type | Required | Function |
 |---|---|---|---|
-| `$schema` | `string` | No | Schema URI for validation. |
+| `$schema` | `string` | Yes | Schema URI for validation. |
 | `type` | `string` | Yes | Must be `FeatureCollection`. |
 | `name` | `string` | No | Human-readable map/layer name. |
 | `version` | `string` | No | Semantic version `X.Y.Z`. |
