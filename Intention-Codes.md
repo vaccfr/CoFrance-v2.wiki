@@ -11,8 +11,8 @@ Defines intention-code groups, including arrival airport lists and custom code m
 
 | Property | Type | Required | Function |
 |---|---|---|---|
-| `$schema` | `string` | No | Schema URI for validation. |
-| `version` | `string` | No | Config version in semantic format `X.Y.Z`. |
+| `$schema` | `string` | Yes | Schema URI for validation. |
+| `version` | `string` | Yes | Config version in semantic format `X.Y.Z`. |
 | `<callsign_prefix>` | `object` | No | Callsign prefix. |
 
 ## Group Object (`< callsign_prefix>`)
