@@ -13,7 +13,7 @@ Defines monitoring areas as a `FeatureCollection` of polygon or multipolygon fea
 |---|---|---|---|
 | `type` | `string` | Yes | Must be `FeatureCollection`. |
 | `name` | `string` | No | Dataset/layer name. |
-| `version` | `string` | No | Semantic version `X.Y.Z`. |
+| `version` | `string` | Yes | Semantic version `X.Y.Z`. |
 | `crs` | `object` | No | CRS metadata object. |
 | `features` | `array[Feature]` | Yes | Monitoring zone features. |
 
