@@ -51,7 +51,7 @@ A custom code cannot contain both `waypoint` and `destination`.
 
 ```json
 {
-	"$schema": "https://example.com/intention_codes.schema.json",
+	"$schema": "https://raw.githubusercontent.com/alexisBalzano/CoFrance-config-files/main/.github/schema/manifest.schema.json",
 	"version": "1.0.0",
 	"LFXX_": {
 		"arrivals": ["LFPG", "LFPO"],
