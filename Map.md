@@ -14,7 +14,7 @@ Provides a generic `FeatureCollection` schema for map layers with flexible featu
 | `$schema` | `string` | Yes | Schema URI for validation. |
 | `type` | `string` | Yes | Must be `FeatureCollection`. |
 | `name` | `string` | No | Human-readable map/layer name. |
-| `version` | `string` | No | Semantic version `X.Y.Z`. |
+| `version` | `string` | Yes | Semantic version `X.Y.Z`. |
 | `crs` | `object` | No | Coordinate reference system definition. |
 | `features` | `array[Feature]` | Yes | List of GeoJSON features. |
 
