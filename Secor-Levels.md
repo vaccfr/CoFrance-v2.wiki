@@ -13,7 +13,7 @@ Defines sector level labels position, style and their vertical ownership layers 
 |---|---|---|---|
 | `type` | `string` | Yes | Must be `FeatureCollection`. |
 | `name` | `string` | No | Dataset name. |
-| `version` | `string` | No | Semantic version `X.Y.Z`. |
+| `version` | `string` | Yes | Semantic version `X.Y.Z`. |
 | `crs` | `object` | No | Coordinate reference system metadata. |
 | `features` | `array[Feature]` | Yes | Sector level point features. |
 
