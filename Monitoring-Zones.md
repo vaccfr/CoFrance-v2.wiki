@@ -64,7 +64,7 @@ Both require numeric `[lon, lat]` pairs (`maxItems: 2`).
 
 ```json
 {
-        "$schema": "https://raw.githubusercontent.com/alexisBalzano/CoFrance-config-files/main/.github/schema/monitoring_zones.schema.json",
+    "$schema": "https://raw.githubusercontent.com/alexisBalzano/CoFrance-config-files/main/.github/schema/monitoring_zones.schema.json",
 	"type": "FeatureCollection",
 	"version": "1.0.0",
 	"features": [
